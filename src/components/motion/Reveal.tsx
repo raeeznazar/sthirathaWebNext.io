@@ -1,61 +1,65 @@
 "use client";
 
-import { motion, useReducedMotion, type Variants } from "framer-motion";
-import type { ReactNode } from "react";
+import type { ReactElement } from "react";
+import { useEffect, useRef, type CSSProperties, type ReactNode } from "react";
 
 type RevealProps = {
   children: ReactNode;
   className?: string;
-  /** Direction the content travels in from. "none" only fades. */
-  direction?: "up" | "left" | "right" | "none";
+  /** Direction the content travels in from. */
+  direction?: "up" | "left" | "right";
+  /** Delay in seconds, handy for staggering grid items. */
   delay?: number;
-  duration?: number;
-  as?: "div" | "li" | "article";
+  as?: "div" | "li" | "article" | "section" | "ul";
 };
 
-const distance = 24;
+// One shared observer for every Reveal on the page (cheaper than one per element).
+let sharedObserver: IntersectionObserver | null = null;
 
-function getVariants(direction: RevealProps["direction"], reduced: boolean): Variants {
-  if (reduced) {
-    return { hidden: { opacity: 0 }, visible: { opacity: 1 } };
+function getObserver(): IntersectionObserver {
+  if (!sharedObserver) {
+    sharedObserver = new IntersectionObserver(
+      (entries) => {
+        entries.forEach((entry) => {
+          if (entry.isIntersecting) {
+            entry.target.classList.add("is-visible");
+            sharedObserver?.unobserve(entry.target);
+          }
+        });
+      },
+      { threshold: 0.12, rootMargin: "0px 0px -6% 0px" },
+    );
   }
-
-  const offset =
-    direction === "left"
-      ? { x: -distance }
-      : direction === "right"
-      ? { x: distance }
-      : direction === "none"
-      ? {}
-      : { y: distance };
-
-  return {
-    hidden: { opacity: 0, ...offset },
-    visible: { opacity: 1, x: 0, y: 0 },
-  };
+  return sharedObserver;
 }
 
+/** Lightweight CSS-based scroll reveal. Replaces framer-motion to cut JS payload. */
 export function Reveal({
   children,
-  className,
+  className = "",
   direction = "up",
   delay = 0,
-  duration = 0.6,
   as = "div",
-}: RevealProps) {
-  const reduced = useReducedMotion();
-  const MotionTag = motion[as];
+}: RevealProps): ReactElement {
+  const ref = useRef<HTMLElement | null>(null);
 
+  useEffect(() => {
+    const el = ref.current;
+    if (!el) return;
+    const observer = getObserver();
+    observer.observe(el);
+    return () => observer.unobserve(el);
+  }, []);
+
+  const Tag = as as "div";
   return (
-    <MotionTag
-      className={className}
-      initial="hidden"
-      whileInView="visible"
-      viewport={{ once: true, amount: 0.2 }}
-      variants={getVariants(direction, Boolean(reduced))}
-      transition={{ duration: reduced ? 0.01 : duration, delay: reduced ? 0 : delay, ease: [0.16, 1, 0.3, 1] }}
+    <Tag
+      ref={ref as React.RefObject<HTMLDivElement>}
+      className={`reveal ${className}`}
+      data-dir={direction}
+      style={{ "--reveal-delay": `${delay}s` } as CSSProperties}
     >
       {children}
-    </MotionTag>
+    </Tag>
   );
 }

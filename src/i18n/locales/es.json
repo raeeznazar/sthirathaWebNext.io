@@ -1,0 +1,288 @@
+{
+  "nav": {
+    "home": "Inicio",
+    "services": "Servicios",
+    "process": "Cómo funciona",
+    "about": "Nosotros",
+    "contact": "Contacto",
+    "faq": "Preguntas frecuentes",
+    "primary": "Navegación principal",
+    "mobile": "Navegación móvil",
+    "openMenu": "Abrir menú",
+    "closeMenu": "Cerrar menú",
+    "homeAria": "Inicio de Sthiratha",
+    "skip": "Ir al contenido"
+  },
+  "language": {
+    "label": "Idioma",
+    "choose": "Elegir idioma"
+  },
+  "actions": {
+    "call": "Llamar",
+    "callNow": "Llamar ahora",
+    "whatsapp": "WhatsApp",
+    "whatsappUs": "Escríbenos por WhatsApp",
+    "chatWhatsapp": "Chatea por WhatsApp",
+    "chatAria": "Chatear con Sthiratha por WhatsApp",
+    "backToTop": "Volver arriba"
+  },
+  "hero": {
+    "titleMain": "Imprenta en Kozhikode (Calicut),",
+    "titleAccent": "de confianza desde 1980.",
+    "description": "Impresión digital y offset, fotocopias, encuadernación de tapa dura y en espiral, tarjetas de identificación, sellos y diseño, todo bajo un mismo techo. Envía tu archivo por WhatsApp y recibe un presupuesto.",
+    "cta": "Pide presupuesto por WhatsApp",
+    "callPhone": "Llamar al {{phone}}",
+    "facts": [
+      {
+        "value": "Desde 1980",
+        "label": "Un nombre conocido de la imprenta en Kozhikode"
+      },
+      {
+        "value": "Todo en un solo lugar",
+        "label": "Impresión, encuadernación, tarjetas de identificación y sellos"
+      },
+      {
+        "value": "Lun–Sáb",
+        "label": "9:30 – 19:30"
+      }
+    ]
+  },
+  "services": {
+    "title": "Todo lo que necesitas, impreso y terminado bajo un mismo techo",
+    "intro": "Desde una sola fotocopia hasta una gran tirada offset, toca cualquier servicio para pedir presupuesto por WhatsApp.",
+    "quote": "Pedir presupuesto",
+    "quoteAria": "Pedir presupuesto de {{service}} por WhatsApp",
+    "popular": "Popular",
+    "groups": {
+      "print": {
+        "label": "Impresión y copias",
+        "blurb": "Desde una sola página hasta grandes tiradas."
+      },
+      "binding": {
+        "label": "Encuadernación y acabados",
+        "blurb": "Proyectos, tesis y registros hechos para durar."
+      },
+      "id-stamps": {
+        "label": "Tarjetas de identificación y sellos",
+        "blurb": "Tarjetas duraderas y sellos nítidos, listos para usar."
+      },
+      "design": {
+        "label": "Diseño y papelería",
+        "blurb": "Listo para imprenta a la primera."
+      }
+    },
+    "items": {
+      "digital-printing": {
+        "title": "Impresión digital",
+        "description": "Impresiones nítidas en color y en blanco y negro para folletos, catálogos, banners, carteles y tiradas cortas."
+      },
+      "offset-printing": {
+        "title": "Impresión offset",
+        "description": "La opción económica para grandes volúmenes: libros, avisos, talonarios de facturas, catálogos y papelería, con calidad de imprenta constante."
+      },
+      "photocopy": {
+        "title": "Fotocopias",
+        "description": "Fotocopias nítidas en color y en blanco y negro, en cualquier cantidad y en el papel que necesites."
+      },
+      "scanning-colour-printing": {
+        "title": "Escaneo e impresión a color",
+        "description": "Escaneo de documentos en alta resolución e impresión a color fiel para certificados, planos y registros."
+      },
+      "hard-binding": {
+        "title": "Encuadernación de tapa dura",
+        "description": "Encuadernación resistente de tapa dura para tesis, libros, registros y archivos, hecha para durar años."
+      },
+      "spiral-wiro-binding": {
+        "title": "Encuadernación en espiral y wire-o",
+        "description": "Encuadernación en espiral y wire-o cuidada que se abre del todo: informes, carpetas de proyecto, manuales y presentaciones."
+      },
+      "lamination": {
+        "title": "Plastificado",
+        "description": "Protege certificados, documentos de identidad, menús y carteles con un acabado plastificado brillante o mate."
+      },
+      "id-card-printing": {
+        "title": "Impresión de tarjetas de identificación",
+        "description": "Tarjetas de PVC resistentes para personal, estudiantes, socios y eventos, con tu propio diseño y foto."
+      },
+      "pre-ink-seal": {
+        "title": "Sellos preentintados",
+        "description": "Sellos autoentintables de impresión nítida: sellos de empresa, firmas, fechas y direcciones."
+      },
+      "graphic-designing": {
+        "title": "Diseño gráfico",
+        "description": "Logotipos, tarjetas de visita, folletos, lonas y publicaciones para redes sociales, diseñados en casa y listos para imprimir a la primera."
+      },
+      "dtp": {
+        "title": "Autoedición (DTP)",
+        "description": "Autoedición para libros, revistas, avisos y formularios, con composición tipográfica experta en inglés y malayalam."
+      },
+      "office-stationery": {
+        "title": "Papelería de oficina",
+        "description": "Material de oficina y papelería de uso diario de buena calidad, para resolver impresión y papelería en una sola visita."
+      }
+    },
+    "moreTitle": "¿Necesitas algo más?",
+    "moreText": "Cuéntanos qué necesitas por WhatsApp y te ayudaremos."
+  },
+  "why": {
+    "title": "Una imprenta en la que puedes confiar",
+    "items": [
+      {
+        "title": "De confianza desde 1980",
+        "text": "Cuatro décadas imprimiendo en Kozhikode, de la tipografía a la impresión digital y offset modernas."
+      },
+      {
+        "title": "Impresión, encuadernación y acabados en un solo lugar",
+        "text": "Impresión, plastificado, encuadernación, sellos y tarjetas de identificación bajo un mismo techo: menos viajes para ti."
+      },
+      {
+        "title": "Ayuda con diseño y autoedición",
+        "text": "Nuestro equipo puede diseñar y componer tu material para que llegue a imprenta listo para imprimir."
+      },
+      {
+        "title": "Fácil de empezar, fácil de contactar",
+        "text": "Envía un archivo o una foto por WhatsApp, llama o pasa por la tienda. Lo mantenemos simple y te damos un presupuesto claro."
+      }
+    ]
+  },
+  "process": {
+    "title": "De la idea a la impresión final en cuatro sencillos pasos",
+    "intro": "Sin jerga ni sorpresas. Esto es lo que puedes esperar al trabajar con nosotros.",
+    "steps": {
+      "send": {
+        "title": "Envía tu archivo o tu idea",
+        "description": "Escríbenos por WhatsApp, llama, envía un correo o pasa directamente por la tienda. Basta con un PDF, una foto de tu muestra o una idea aproximada."
+      },
+      "quote": {
+        "title": "Recibe un presupuesto claro",
+        "description": "Indícanos la cantidad, el tamaño y el papel. Confirmamos el precio y el plazo antes de empezar cualquier trabajo."
+      },
+      "proof": {
+        "title": "Aprueba y nosotros imprimimos",
+        "description": "En los trabajos de diseño y autoedición apruebas primero una prueba. Después imprimimos, encuadernamos y terminamos tu trabajo."
+      },
+      "collect": {
+        "title": "Recoge o recibe",
+        "description": "Recoge tu pedido en nuestra tienda de Kannur Road, en Kozhikode, o consúltanos por la entrega de tu pedido."
+      }
+    }
+  },
+  "cta": {
+    "title": "¿Tienes algo que imprimir? Envíanoslo.",
+    "text": "Comparte tu archivo o tu idea por WhatsApp y te responderemos con un presupuesto."
+  },
+  "faq": {
+    "title": "Preguntas frecuentes",
+    "intro": "Respuestas rápidas antes de ponerte en contacto.",
+    "items": [
+      {
+        "q": "¿Cómo obtengo un precio para mi trabajo de impresión?",
+        "a": "Escríbenos por WhatsApp con tu archivo (o una foto de lo que necesitas), la cantidad, el tamaño y el papel. Te responderemos con un presupuesto claro. También puedes llamarnos o pasar por la tienda."
+      },
+      {
+        "q": "¿Cómo puedo enviar mi archivo?",
+        "a": "La forma más rápida es WhatsApp al {{phone}}. También puedes escribir a {{email}} o traerlo en una memoria USB a nuestra tienda."
+      },
+      {
+        "q": "¿Ofrecen diseño y composición (DTP)?",
+        "a": "Sí. Ofrecemos diseño gráfico y autoedición (DTP) para libros, revistas, avisos y formularios, en inglés y malayalam."
+      },
+      {
+        "q": "¿Realizan grandes tiradas e impresión offset además de trabajos pequeños?",
+        "a": "Sí. Hacemos impresión digital para tiradas cortas e impresión offset para cantidades mayores. Dinos la cantidad y te sugeriremos la mejor opción para tu presupuesto."
+      },
+      {
+        "q": "¿Qué necesitan para hacer una tarjeta de identificación?",
+        "a": "Envía el diseño o los datos (nombre, foto, número de identificación, logotipo) y la cantidad de tarjetas. Imprimimos tarjetas de identificación de PVC resistentes para oficinas, escuelas, eventos y socios."
+      },
+      {
+        "q": "¿Dónde están ubicados y cuándo abren?",
+        "a": "Estamos en {{address}}. Horario: {{hours}}."
+      }
+    ]
+  },
+  "contact": {
+    "title": "Visítanos, llámanos o escríbenos",
+    "intro": "La forma más rápida de obtener un presupuesto es WhatsApp. ¿Prefieres hablar? Llama o pasa por la tienda.",
+    "phoneLabel": "Teléfono y WhatsApp",
+    "hoursLabel": "Horario de apertura",
+    "hoursValue": "Lun–Sáb, 9:30 – 19:30",
+    "open": "Abierto ahora",
+    "closed": "Cerrado ahora",
+    "visitLabel": "Visita la tienda",
+    "directions": "Cómo llegar",
+    "emailLabel": "Correo electrónico",
+    "formTitle": "Pedir presupuesto",
+    "formIntro": "Cuéntanos qué necesitas. Responderemos por WhatsApp o por correo electrónico.",
+    "mapTitle": "Sthiratha en Google Maps"
+  },
+  "form": {
+    "name": "Tu nombre",
+    "phone": "Número de teléfono",
+    "service": "¿Qué necesitas?",
+    "servicePlaceholder": "Elige un servicio (opcional)",
+    "email": "Correo electrónico",
+    "emailHint": "(solo para consultas por correo)",
+    "message": "Cuéntanos sobre tu trabajo",
+    "messagePlaceholder": "Cantidad, tamaño, papel, fecha límite…",
+    "errName": "Por favor, escribe tu nombre.",
+    "errPhone": "Por favor, escribe tu número de teléfono.",
+    "errPhoneInvalid": "Por favor, escribe un número de teléfono válido de 10 dígitos.",
+    "errEmail": "Por favor, escribe un correo electrónico válido.",
+    "errEmailNeeded": "Se necesita un correo electrónico para enviar por correo.",
+    "errMessage": "Cuéntanos brevemente qué necesitas.",
+    "sendWhatsapp": "Enviar por WhatsApp",
+    "sendEmail": "Enviar por correo",
+    "sending": "Enviando…",
+    "sent": "¡Gracias! Tu consulta ha sido enviada. Te responderemos pronto.",
+    "error": "Lo sentimos, no se pudo enviar. Escríbenos por WhatsApp o llámanos al",
+    "honeypot": "Deja este campo vacío"
+  },
+  "footer": {
+    "about": "Impresión digital y offset, encuadernación, tarjetas de identificación, sellos y diseño en Kozhikode desde 1980.",
+    "services": "Servicios",
+    "explore": "Explorar",
+    "visit": "Visítanos",
+    "rights": "{{year}} © Sthiratha. Todos los derechos reservados.",
+    "credit": "Diseñado con ♥ por {{name}}",
+    "terms": "Términos y condiciones",
+    "privacy": "Política de privacidad",
+    "contactUs": "Contáctanos",
+    "address": "S.K. Arcade, Kannur Road, West Nadakkave, Vandipetta, West Hill, Kozhikode, Kerala 673011"
+  },
+  "about": {
+    "heroA": "Imprimiendo en Kozhikode",
+    "heroB": "desde 1980",
+    "crumbHome": "Inicio",
+    "crumbStory": "Nuestra historia",
+    "imageAlt": "Archivo de la imprenta Sthiratha de sus primeros días",
+    "title": "De la redacción a la sala de impresión",
+    "p1": "nació en 1980 como un periódico vespertino y más tarde se amplió con revistas semanales. Después pasamos al sector comercial, empezando por la tradicional impresión tipográfica y avanzando hacia la impresión digital y offset para ofrecer soluciones de impresión de alta calidad.",
+    "p2": "En respuesta a la era de internet, ahora damos el paso hacia el marketing digital y el diseño web, para ofrecer un apoyo sólido a tu marca y a tu negocio.",
+    "qualityTitle": "Nuestra calidad.",
+    "qualityText": "Nuestro objetivo es ofrecerte los mejores productos y servicios, para tu mayor satisfacción.",
+    "journeyTitle": "Cómo crecimos junto a Kozhikode",
+    "milestones": [
+      {
+        "year": "1980",
+        "title": "Un periódico vespertino",
+        "text": "Sthiratha comienza como periódico vespertino y luego se amplía con revistas semanales."
+      },
+      {
+        "year": "Después",
+        "title": "Impresión tipográfica comercial",
+        "text": "Entramos en el sector comercial, empezando por la tradicional impresión tipográfica."
+      },
+      {
+        "year": "Luego",
+        "title": "Impresión digital y offset",
+        "text": "Avanzamos hacia la tecnología digital y offset para ofrecer soluciones de impresión de alta calidad."
+      },
+      {
+        "year": "Hoy",
+        "title": "Marketing digital y diseño web",
+        "text": "Para la era de internet, ahora también apoyamos tu marca y tu negocio con marketing digital y diseño web."
+      }
+    ]
+  }
+}

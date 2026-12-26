@@ -35,9 +35,31 @@ const config: Config = {
           900: "#121f4c",
         },
         dark: "#161e2d",
+        // Second brand colour: the red "R" in the Sthiratha logo.
+        brand: { red: "#d4262f", "red-dark": "#b11c24" },
+        // Warm paper tone for alternating sections (a printing-house feel).
+        paper: "#faf7f2",
+        // CMYK process colours, used sparingly as a print-trade motif.
+        cmyk: { c: "#00aeef", m: "#ec008c", y: "#ffd400", k: "#161e2d" },
+        whatsapp: { DEFAULT: "#1faa59", dark: "#168a47" },
       },
       fontFamily: {
-        sans: ["var(--font-poppins)", "system-ui", "sans-serif"],
+        sans: [
+          "var(--font-poppins)",
+          "var(--font-dv)",
+          "var(--font-ml)",
+          "var(--font-ar)",
+          "system-ui",
+          "sans-serif",
+        ],
+        display: [
+          "var(--font-serif)",
+          "var(--font-dv)",
+          "var(--font-ml)",
+          "var(--font-ar)",
+          "Georgia",
+          "serif",
+        ],
       },
       maxWidth: {
         "8xl": "1320px",
@@ -69,6 +91,10 @@ const config: Config = {
           "0%": { transform: "scale(1.08)" },
           "100%": { transform: "scale(1)" },
         },
+        menuIn: {
+          "0%": { opacity: "0", transform: "translateY(-8px)" },
+          "100%": { opacity: "1", transform: "translateY(0)" },
+        },
         shimmer: {
           "0%": { backgroundPosition: "-200% 0" },
           "100%": { backgroundPosition: "200% 0" },
@@ -78,6 +104,7 @@ const config: Config = {
         fadeInUp: "fadeInUp 0.6s ease-out both",
         blob: "blob 16s ease-in-out infinite",
         shimmer: "shimmer 2s linear infinite",
+        menuIn: "menuIn 0.25s cubic-bezier(0.16, 1, 0.3, 1) both",
       },
     },
   },

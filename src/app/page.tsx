@@ -1,27 +1,46 @@
+import type { ReactElement } from "react";
 import type { Metadata } from "next";
-import { HeroSlider } from "@/components/sections/HeroSlider";
-import { Process } from "@/components/sections/Process";
+import { Hero } from "@/components/sections/Hero";
 import { Services } from "@/components/sections/Services";
+import { WhyUs } from "@/components/sections/WhyUs";
+import { Process } from "@/components/sections/Process";
+import { Faq } from "@/components/sections/Faq";
+import { CtaBand } from "@/components/sections/CtaBand";
 import { Contact } from "@/components/sections/Contact";
-import { SITE } from "@/lib/constants";
+import { FAQS } from "@/data/faq";
+import { serializeJsonLd } from "@/lib/jsonLd";
+import { pageMeta } from "@/lib/seo";
 
-export const metadata: Metadata = {
-  title: `${SITE.name} | Digital & Offset Printing, Binding, ID Cards in Kozhikode`,
-  description: SITE.description,
-  alternates: { canonical: "/" },
-  openGraph: {
-    url: SITE.url,
-    title: `${SITE.name} | Digital & Offset Printing, Binding, ID Cards in Kozhikode`,
-    description: SITE.description,
-  },
+const TITLE = "Printing Press in Kozhikode (Calicut) | Sthiratha Since 1980";
+const DESCRIPTION =
+  "Digital & offset printing, binding, lamination, ID cards and pre-inked stamps in Kozhikode (Calicut). Trusted since 1980. Send your file on WhatsApp.";
+
+export const metadata: Metadata = pageMeta({ title: TITLE, description: DESCRIPTION, path: "/" });
+
+const faqSchema = {
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  mainEntity: FAQS.map((f) => ({
+    "@type": "Question",
+    name: f.q,
+    acceptedAnswer: { "@type": "Answer", text: f.a },
+  })),
 };
 
-export default function HomePage() {
+export default function HomePage(): ReactElement {
   return (
     <>
-      <HeroSlider />
-      <Process />
+      <script
+        type="application/ld+json"
+        // eslint-disable-next-line react/no-danger
+        dangerouslySetInnerHTML={{ __html: serializeJsonLd(faqSchema) }}
+      />
+      <Hero />
       <Services />
+      <WhyUs />
+      <Process />
+      <CtaBand />
+      <Faq />
       <Contact />
     </>
   );

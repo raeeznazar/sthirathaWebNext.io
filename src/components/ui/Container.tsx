@@ -1,4 +1,4 @@
-import type { ReactNode } from "react";
+import type { ReactNode, ReactElement } from "react";
 
 export function Container({
   children,
@@ -6,10 +6,8 @@ export function Container({
 }: {
   children: ReactNode;
   className?: string;
-}) {
+}): ReactElement {
   return (
-    <div className={`mx-auto w-full max-w-8xl px-4 sm:px-6 lg:px-8 ${className}`}>
-      {children}
-    </div>
+    <div className={`mx-auto w-full max-w-8xl px-4 sm:px-6 lg:px-8 ${className}`}>{children}</div>
   );
 }
