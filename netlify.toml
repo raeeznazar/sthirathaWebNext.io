@@ -1,3 +1,36 @@
 [build]
   command = "npm run build"
   publish = "out"
+
+# Old About URL -> new one (Next static export can't issue redirects itself).
+[[redirects]]
+  from = "/aboutUs-details"
+  to = "/about"
+  status = 301
+
+[[redirects]]
+  from = "/aboutUs-details/"
+  to = "/about"
+  status = 301
+
+[[headers]]
+  for = "/*"
+  [headers.values]
+    X-Content-Type-Options = "nosniff"
+    X-Frame-Options = "SAMEORIGIN"
+    Referrer-Policy = "strict-origin-when-cross-origin"
+    Permissions-Policy = "camera=(), microphone=(), geolocation=()"
+    # Report-only first: check the browser console on the live site, then rename this key to
+    # Content-Security-Policy to enforce it. Inline scripts are unavoidable in a static Next.js export.
+    Content-Security-Policy-Report-Only = "default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; img-src 'self' data: https:; font-src 'self' data:; connect-src 'self' https://api.emailjs.com; frame-src https://www.google.com; base-uri 'self'; form-action 'self'; object-src 'none'; frame-ancestors 'self'"
+
+# Fingerprinted build assets never change: cache for a year.
+[[headers]]
+  for = "/_next/static/*"
+  [headers.values]
+    Cache-Control = "public, max-age=31536000, immutable"
+
+[[headers]]
+  for = "/images/*"
+  [headers.values]
+    Cache-Control = "public, max-age=2592000"

@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-25T23:11:49.115463Z",
+  "title": "Design System: Sthiratha Press & Digital Printing",
+  "extensions": {
+    "shadows": [
+      {
+        "name": "card",
+        "value": "0 4px 24px 0 rgba(15,23,42,0.08)",
+        "purpose": "Resting card"
+      },
+      {
+        "name": "card-hover",
+        "value": "0 16px 40px -8px rgba(15,23,42,0.18)",
+        "purpose": "Hover lift"
+      }
+    ],
+    "motion": [
+      {
+        "name": "ease-premium",
+        "value": "cubic-bezier(0.16, 1, 0.3, 1)",
+        "purpose": "Reveals and hovers"
+      }
+    ],
+    "breakpoints": [
+      {
+        "name": "sm",
+        "value": "640px"
+      },
+      {
+        "name": "lg",
+        "value": "1024px"
+      },
+      {
+        "name": "xl",
+        "value": "1280px"
+      }
+    ]
+  },
+  "components": [
+    {
+      "name": "WhatsApp Button",
+      "kind": "button",
+      "refersTo": "button-whatsapp",
+      "description": "Primary conversion action.",
+      "html": "<button class=\"ds-wa\">Get a quote</button>",
+      "css": ".ds-wa{background:#1faa59;color:#fff;padding:12px 24px;border:0;border-radius:2px;font:600 14px Poppins,sans-serif}.ds-wa:hover{background:#168a47}.ds-wa:focus-visible{outline:2px solid #2f55d4;outline-offset:2px}"
+    }
+  ],
+  "narrative": {
+    "northStar": "The Finished Proof Sheet",
+    "overview": "A press that has run since 1980 should look like a sheet that has passed proofing.",
+    "keyCharacteristics": [],
+    "rules": [
+      {
+        "name": "The Print Dots Rule",
+        "body": "Cyan, magenta, yellow and black appear only as the small CMYK dot motif, never as fills.",
+        "section": "colors"
+      }
+    ],
+    "dos": [],
+    "donts": []
+  },
+  "designMdFingerprint": {
+    "algorithm": "sha256",
+    "normalization": "lf-v1",
+    "digest": "b8b407dd886614cc436d22c97a10d7025ab4ef69e5ea97807096c93954e36535"
+  }
+}

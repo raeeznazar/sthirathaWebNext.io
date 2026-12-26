@@ -1,62 +1,42 @@
-import Image from "next/image";
+"use client";
+
+import type { ReactElement } from "react";
+import { useTranslation } from "react-i18next";
 import { PROCESS_STEPS } from "@/data/process";
 import { Container } from "@/components/ui/Container";
+import { SectionHeading } from "@/components/ui/SectionHeading";
 import { Reveal } from "@/components/motion/Reveal";
-import { assetPath } from "@/lib/asset-path";
 
-export function Process() {
+export function Process(): ReactElement {
+  const { t } = useTranslation();
   return (
-    <section className="relative overflow-hidden bg-gray-50 py-20">
-      <div
-        className="pointer-events-none absolute -left-40 top-0 -z-0 h-[420px] w-[420px] rounded-full bg-primary-100/60 blur-[100px]"
-        aria-hidden="true"
-      />
+    <section
+      id="process"
+      className="scroll-mt-20 bg-gradient-to-b from-white to-primary-50 py-12 sm:py-24"
+    >
+      <Container>
+        <SectionHeading title={t("process.title")}>{t("process.intro")}</SectionHeading>
 
-      <Container className="relative">
-        <Reveal className="mx-auto mb-14 max-w-2xl text-center">
-          <h2 className="text-2xl font-bold text-dark sm:text-3xl">How It Works?</h2>
-          <p className="mt-3 text-muted">
-            Embark on a seamless creative journey with us, from initial concept to final
-            delivery, where your vision becomes reality through our comprehensive design,
-            refinement, and production process.
-          </p>
-        </Reveal>
-
-        <div className="mx-auto flex max-w-5xl flex-col gap-16">
-          {PROCESS_STEPS.map((step, index) => {
-            const reversed = index % 2 === 1;
-            return (
-              <div
-                key={step.id}
-                className={`grid grid-cols-1 items-center gap-8 md:grid-cols-2 ${
-                  reversed ? "md:[&>*:first-child]:order-2" : ""
-                }`}
-              >
-                <Reveal direction={reversed ? "right" : "left"} className="mx-auto w-full max-w-xs">
-                  <div className="overflow-hidden rounded-xl">
-                    <Image
-                      src={assetPath(step.image)}
-                      alt={step.title}
-                      width={350}
-                      height={320}
-                      className="h-auto w-full transition-transform duration-500 ease-premium hover:scale-105"
-                    />
-                  </div>
-                </Reveal>
-                <Reveal
-                  direction={reversed ? "left" : "right"}
-                  delay={0.1}
-                  className={reversed ? "text-left md:text-right" : "text-left"}
-                >
-                  <h3 className="text-lg font-semibold text-dark">
-                    <span className="text-primary-500">{index + 1}.</span> {step.title}
-                  </h3>
-                  <p className="mt-3 text-sm leading-relaxed text-muted">{step.description}</p>
-                </Reveal>
-              </div>
-            );
-          })}
-        </div>
+        <ol className="grid grid-cols-1 gap-x-8 gap-y-10 md:grid-cols-2 lg:grid-cols-4">
+          {PROCESS_STEPS.map((step, index) => (
+            <Reveal
+              as="li"
+              key={step.id}
+              delay={index * 0.08}
+              className="relative overflow-hidden rounded-2xl bg-white p-6 pt-7 shadow-card ring-1 ring-dark/5 before:absolute before:inset-x-0 before:top-0 before:h-1.5 before:bg-primary-600"
+            >
+              <span className="font-display text-6xl font-semibold leading-none text-primary-600/25">
+                {String(index + 1).padStart(2, "0")}
+              </span>
+              <h3 className="mt-3 font-display text-xl font-semibold text-dark">
+                {t(`process.steps.${step.id}.title`)}
+              </h3>
+              <p className="mt-2 text-sm leading-relaxed text-muted">
+                {t(`process.steps.${step.id}.description`)}
+              </p>
+            </Reveal>
+          ))}
+        </ol>
       </Container>
     </section>
   );

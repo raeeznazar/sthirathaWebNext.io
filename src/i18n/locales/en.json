@@ -1,0 +1,288 @@
+{
+  "nav": {
+    "home": "Home",
+    "services": "Services",
+    "process": "How it works",
+    "about": "About",
+    "contact": "Contact",
+    "faq": "FAQ",
+    "primary": "Primary",
+    "mobile": "Mobile",
+    "openMenu": "Open menu",
+    "closeMenu": "Close menu",
+    "homeAria": "Sthiratha home",
+    "skip": "Skip to content"
+  },
+  "language": {
+    "label": "Language",
+    "choose": "Choose language"
+  },
+  "actions": {
+    "call": "Call",
+    "callNow": "Call now",
+    "whatsapp": "WhatsApp",
+    "whatsappUs": "WhatsApp us",
+    "chatWhatsapp": "Chat on WhatsApp",
+    "chatAria": "Chat with Sthiratha on WhatsApp",
+    "backToTop": "Back to top"
+  },
+  "hero": {
+    "titleMain": "Printing press in Kozhikode (Calicut),",
+    "titleAccent": "trusted since 1980.",
+    "description": "Digital & offset printing, photocopy, hard & spiral binding, ID cards, stamps and design, all under one roof. Send your file on WhatsApp and get a quote.",
+    "cta": "Get a quote on WhatsApp",
+    "callPhone": "Call {{phone}}",
+    "facts": [
+      {
+        "value": "Since 1980",
+        "label": "A Kozhikode name in print"
+      },
+      {
+        "value": "One-stop shop",
+        "label": "Printing, binding, ID cards & stamps"
+      },
+      {
+        "value": "Mon–Sat",
+        "label": "9:30 AM – 7:30 PM"
+      }
+    ]
+  },
+  "services": {
+    "title": "Everything you need, printed & finished under one roof",
+    "intro": "Sthiratha is a printing press on Kannur Road, West Nadakkave, Kozhikode (Calicut). From a single photocopy to a bulk offset run, tap any service to get a quote on WhatsApp.",
+    "quote": "Get a quote",
+    "quoteAria": "Get a quote for {{service}} on WhatsApp",
+    "popular": "Popular",
+    "groups": {
+      "print": {
+        "label": "Printing & copying",
+        "blurb": "From a single page to bulk runs."
+      },
+      "binding": {
+        "label": "Binding & finishing",
+        "blurb": "Projects, theses and records that last."
+      },
+      "id-stamps": {
+        "label": "ID cards & stamps",
+        "blurb": "Durable cards and crisp, ready-to-use seals."
+      },
+      "design": {
+        "label": "Design & stationery",
+        "blurb": "Ready for press, the first time."
+      }
+    },
+    "items": {
+      "digital-printing": {
+        "title": "Digital printing",
+        "description": "Sharp colour and mono prints for flyers, brochures, banners, posters and short runs."
+      },
+      "offset-printing": {
+        "title": "Offset printing",
+        "description": "The economical choice for bulk jobs: books, notices, invoice books, brochures and stationery with consistent, press-quality results."
+      },
+      "photocopy": {
+        "title": "Photocopy",
+        "description": "Clean colour and mono photocopies in any quantity, on the paper you need."
+      },
+      "scanning-colour-printing": {
+        "title": "Scanning & colour printing",
+        "description": "High-resolution document scanning and accurate colour printing for certificates, drawings and records."
+      },
+      "hard-binding": {
+        "title": "Hard binding",
+        "description": "Durable hard-cover binding for thesis, books, registers and archives, finished to last for years."
+      },
+      "spiral-wiro-binding": {
+        "title": "Spiral & wiro binding",
+        "description": "Neat spiral and wiro binding that opens flat: reports, project files, manuals and presentations."
+      },
+      "lamination": {
+        "title": "Lamination",
+        "description": "Protect certificates, ID papers, menus and posters with a clean, glossy or matte laminated finish."
+      },
+      "id-card-printing": {
+        "title": "ID card printing",
+        "description": "Durable PVC cards for staff, students, members and events, with your own design and photo."
+      },
+      "pre-ink-seal": {
+        "title": "Pre-ink stamps & seals",
+        "description": "Self-inking stamps with clear, sharp impressions: company seals, signatures, dates and address stamps."
+      },
+      "graphic-designing": {
+        "title": "Graphic design",
+        "description": "Logos, visiting cards, brochures, flex and social posts, designed in-house and print-ready the first time."
+      },
+      "dtp": {
+        "title": "Desktop publishing (DTP)",
+        "description": "Desktop publishing for books, magazines, notices and forms, with expert typesetting in English and Malayalam."
+      },
+      "office-stationery": {
+        "title": "Office stationery",
+        "description": "Good-quality office supplies and everyday stationery, so you can get your printing and stationery in one visit."
+      }
+    },
+    "moreTitle": "Need something else?",
+    "moreText": "Tell us what you need on WhatsApp and we'll help you."
+  },
+  "why": {
+    "title": "A printing house you can rely on",
+    "items": [
+      {
+        "title": "Trusted since 1980",
+        "text": "Four decades of printing in Kozhikode, from letterpress to modern digital and offset."
+      },
+      {
+        "title": "Print, bind & finish in one place",
+        "text": "Printing, lamination, binding, stamps and ID cards under one roof means fewer trips for you."
+      },
+      {
+        "title": "Design & DTP support",
+        "text": "Our team can design and typeset your material so it arrives at the press ready to print."
+      },
+      {
+        "title": "Easy to start, easy to reach",
+        "text": "Send a file or photo on WhatsApp, call, or walk in. We keep it simple and get you a clear quote."
+      }
+    ]
+  },
+  "process": {
+    "title": "From idea to finished print in four easy steps",
+    "intro": "No jargon, no surprises. Here's what to expect when you work with us.",
+    "steps": {
+      "send": {
+        "title": "Send your file or idea",
+        "description": "Message us on WhatsApp, call, email, or just walk in. A PDF, a photo of your sample or a rough idea is enough."
+      },
+      "quote": {
+        "title": "Get a clear quote",
+        "description": "Tell us quantity, size and paper. We confirm the price and timeline before any work starts."
+      },
+      "proof": {
+        "title": "Approve & we print",
+        "description": "For design and DTP jobs you approve a proof first. Then we print, bind and finish your job."
+      },
+      "collect": {
+        "title": "Collect or receive",
+        "description": "Pick up from our Kannur Road shop in Kozhikode, or ask us about delivery for your order."
+      }
+    }
+  },
+  "cta": {
+    "title": "Have something to print? Send it over.",
+    "text": "Share your file or idea on WhatsApp and we'll get back to you with a quote."
+  },
+  "faq": {
+    "title": "Frequently asked questions",
+    "intro": "Quick answers before you get in touch.",
+    "items": [
+      {
+        "q": "How do I get a price for my printing job?",
+        "a": "Message us on WhatsApp with your file (or a photo of what you need), the quantity, size and paper. We will reply with a clear quote. You can also call us or visit the shop."
+      },
+      {
+        "q": "How can I send my file?",
+        "a": "The quickest way is WhatsApp on {{phone}}. You can also email {{email}}, or bring it on a pen drive to our shop."
+      },
+      {
+        "q": "Do you offer design and typesetting (DTP)?",
+        "a": "Yes. We offer graphic design and desktop publishing (DTP) for books, magazines, notices and forms, in English and Malayalam."
+      },
+      {
+        "q": "Do you handle bulk and offset printing as well as small jobs?",
+        "a": "Yes. We do digital printing for short runs and offset printing for larger quantities. Tell us the quantity and we will suggest the best option for your budget."
+      },
+      {
+        "q": "What do you need to make an ID card?",
+        "a": "Share the design or details (name, photo, ID number, logo) and the number of cards. We print durable PVC ID cards for offices, schools, events and members."
+      },
+      {
+        "q": "Where are you located and when are you open?",
+        "a": "We are at {{address}}. Open {{hours}}."
+      }
+    ]
+  },
+  "contact": {
+    "title": "Visit us, call us or message us",
+    "intro": "The fastest way to get a quote is WhatsApp. Prefer to talk? Call, or drop by the shop.",
+    "phoneLabel": "Phone & WhatsApp",
+    "hoursLabel": "Opening hours",
+    "hoursValue": "Mon–Sat, 9:30 AM – 7:30 PM",
+    "open": "Open now",
+    "closed": "Closed now",
+    "visitLabel": "Visit the shop",
+    "directions": "Get directions",
+    "emailLabel": "Email",
+    "formTitle": "Request a quote",
+    "formIntro": "Tell us what you need. We'll reply on WhatsApp or by email.",
+    "mapTitle": "Sthiratha on Google Maps"
+  },
+  "form": {
+    "name": "Your name",
+    "phone": "Phone number",
+    "service": "What do you need?",
+    "servicePlaceholder": "Select a service (optional)",
+    "email": "Email",
+    "emailHint": "(only for email enquiries)",
+    "message": "Tell us about your job",
+    "messagePlaceholder": "Quantity, size, paper, deadline…",
+    "errName": "Please enter your name.",
+    "errPhone": "Please enter your phone number.",
+    "errPhoneInvalid": "Please enter a valid 10-digit phone number.",
+    "errEmail": "Please enter a valid email address.",
+    "errEmailNeeded": "An email address is needed to send by email.",
+    "errMessage": "Tell us briefly what you need.",
+    "sendWhatsapp": "Send on WhatsApp",
+    "sendEmail": "Send by email",
+    "sending": "Sending…",
+    "sent": "Thank you! Your enquiry has been sent. We'll get back to you soon.",
+    "error": "Sorry, that didn't go through. Please WhatsApp or call us on",
+    "honeypot": "Leave this field empty"
+  },
+  "footer": {
+    "about": "Digital & offset printing, binding, ID cards, stamps and design in Kozhikode since 1980.",
+    "services": "Services",
+    "explore": "Explore",
+    "visit": "Visit us",
+    "rights": "{{year}} © Sthiratha. All rights reserved.",
+    "credit": "Designed with ♥ by {{name}}",
+    "terms": "Terms & Conditions",
+    "privacy": "Privacy Policy",
+    "contactUs": "Contact us",
+    "address": "S.K. Arcade, Kannur Road, West Nadakkave, Vandipetta, West Hill, Kozhikode, Kerala 673011"
+  },
+  "about": {
+    "heroA": "Printing in Kozhikode,",
+    "heroB": "since 1980",
+    "crumbHome": "Home",
+    "crumbStory": "Our story",
+    "imageAlt": "Sthiratha press archive from the early days",
+    "title": "From the newsroom to the print room",
+    "p1": "began in 1980 as an evening newspaper and later expanded to include weekly magazines. We then moved into the commercial sector, starting with traditional letterpress printing and advancing to digital and offset printing to deliver high-quality printing solutions.",
+    "p2": "In response to the internet era, we are now stepping into digital marketing and web design, to offer robust support for your brand and business.",
+    "qualityTitle": "Our quality.",
+    "qualityText": "Our goal is to provide you with the best and happiest products and services around.",
+    "journeyTitle": "How we grew with Kozhikode",
+    "milestones": [
+      {
+        "year": "1980",
+        "title": "An evening newspaper",
+        "text": "Sthiratha begins as an evening newspaper, later growing to include weekly magazines."
+      },
+      {
+        "year": "Next",
+        "title": "Commercial letterpress printing",
+        "text": "We step into the commercial sector, starting with traditional letterpress printing."
+      },
+      {
+        "year": "Then",
+        "title": "Digital & offset printing",
+        "text": "We advance to digital and offset technology for high-quality printing solutions."
+      },
+      {
+        "year": "Today",
+        "title": "Digital marketing & web design",
+        "text": "For the internet era, we now also support your brand and business with digital marketing and web design."
+      }
+    ]
+  }
+}

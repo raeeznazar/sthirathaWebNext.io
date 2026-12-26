@@ -1,0 +1,288 @@
+{
+  "nav": {
+    "home": "Accueil",
+    "services": "Services",
+    "process": "Comment ça marche",
+    "about": "À propos",
+    "contact": "Contact",
+    "faq": "FAQ",
+    "primary": "Navigation principale",
+    "mobile": "Navigation mobile",
+    "openMenu": "Ouvrir le menu",
+    "closeMenu": "Fermer le menu",
+    "homeAria": "Accueil Sthiratha",
+    "skip": "Aller au contenu"
+  },
+  "language": {
+    "label": "Langue",
+    "choose": "Choisir la langue"
+  },
+  "actions": {
+    "call": "Appeler",
+    "callNow": "Appeler maintenant",
+    "whatsapp": "WhatsApp",
+    "whatsappUs": "Écrivez-nous sur WhatsApp",
+    "chatWhatsapp": "Discuter sur WhatsApp",
+    "chatAria": "Discuter avec Sthiratha sur WhatsApp",
+    "backToTop": "Retour en haut"
+  },
+  "hero": {
+    "titleMain": "Imprimerie à Kozhikode (Calicut),",
+    "titleAccent": "de confiance depuis 1980.",
+    "description": "Impression numérique et offset, photocopie, reliure rigide et spirale, cartes d'identité, tampons et graphisme, le tout sous un même toit. Envoyez votre fichier sur WhatsApp et recevez un devis.",
+    "cta": "Obtenir un devis sur WhatsApp",
+    "callPhone": "Appeler le {{phone}}",
+    "facts": [
+      {
+        "value": "Depuis 1980",
+        "label": "Une référence de l'imprimerie à Kozhikode"
+      },
+      {
+        "value": "Tout au même endroit",
+        "label": "Impression, reliure, cartes d'identification et tampons"
+      },
+      {
+        "value": "Lun–Sam",
+        "label": "9h30 – 19h30"
+      }
+    ]
+  },
+  "services": {
+    "title": "Tout ce dont vous avez besoin, imprimé et façonné sous un même toit",
+    "intro": "D'une simple photocopie à un grand tirage offset, touchez un service pour obtenir un devis sur WhatsApp.",
+    "quote": "Obtenir un devis",
+    "quoteAria": "Obtenir un devis pour {{service}} sur WhatsApp",
+    "popular": "Populaire",
+    "groups": {
+      "print": {
+        "label": "Impression et copie",
+        "blurb": "D'une seule page aux gros tirages."
+      },
+      "binding": {
+        "label": "Reliure et finitions",
+        "blurb": "Projets, thèses et registres faits pour durer."
+      },
+      "id-stamps": {
+        "label": "Cartes d'identification et tampons",
+        "blurb": "Cartes durables et tampons nets, prêts à l'emploi."
+      },
+      "design": {
+        "label": "Graphisme et papeterie",
+        "blurb": "Prêt pour l'impression, dès le premier essai."
+      }
+    },
+    "items": {
+      "digital-printing": {
+        "title": "Impression numérique",
+        "description": "Impressions couleur et noir et blanc nettes pour flyers, brochures, bannières, affiches et petits tirages."
+      },
+      "offset-printing": {
+        "title": "Impression offset",
+        "description": "Le choix économique pour les gros volumes : livres, avis, carnets de factures, brochures et papeterie, avec une qualité constante."
+      },
+      "photocopy": {
+        "title": "Photocopie",
+        "description": "Photocopies couleur et noir et blanc nettes, en toute quantité, sur le papier de votre choix."
+      },
+      "scanning-colour-printing": {
+        "title": "Numérisation et impression couleur",
+        "description": "Numérisation haute résolution et impression couleur fidèle pour certificats, plans et dossiers."
+      },
+      "hard-binding": {
+        "title": "Reliure rigide",
+        "description": "Reliure à couverture rigide durable pour thèses, livres, registres et archives, conçue pour durer des années."
+      },
+      "spiral-wiro-binding": {
+        "title": "Reliure spirale et wire-o",
+        "description": "Reliure spirale et wire-o soignée qui s'ouvre à plat : rapports, dossiers de projet, manuels et présentations."
+      },
+      "lamination": {
+        "title": "Plastification",
+        "description": "Protégez certificats, pièces d'identité, menus et affiches grâce à une plastification brillante ou mate."
+      },
+      "id-card-printing": {
+        "title": "Impression de cartes d'identification",
+        "description": "Cartes PVC durables pour le personnel, les élèves, les membres et les événements, avec votre propre design et votre photo."
+      },
+      "pre-ink-seal": {
+        "title": "Tampons pré-encrés et cachets",
+        "description": "Tampons auto-encreurs à l'empreinte nette : cachets d'entreprise, signatures, dates et adresses."
+      },
+      "graphic-designing": {
+        "title": "Graphisme",
+        "description": "Logos, cartes de visite, brochures, bâches et publications pour les réseaux sociaux, conçus sur place et prêts à imprimer dès la première fois."
+      },
+      "dtp": {
+        "title": "PAO (publication assistée par ordinateur)",
+        "description": "PAO pour livres, magazines, avis et formulaires, avec une composition experte en anglais et en malayalam."
+      },
+      "office-stationery": {
+        "title": "Papeterie de bureau",
+        "description": "Fournitures de bureau et papeterie courante de bonne qualité, pour tout obtenir en une seule visite."
+      }
+    },
+    "moreTitle": "Besoin d'autre chose ?",
+    "moreText": "Dites-nous ce qu'il vous faut sur WhatsApp, nous vous aiderons."
+  },
+  "why": {
+    "title": "Une imprimerie sur laquelle vous pouvez compter",
+    "items": [
+      {
+        "title": "De confiance depuis 1980",
+        "text": "Quatre décennies d'impression à Kozhikode, de la typographie au numérique et à l'offset modernes."
+      },
+      {
+        "title": "Impression, reliure et finitions au même endroit",
+        "text": "Impression, plastification, reliure, tampons et cartes d'identification sous un même toit : moins de déplacements pour vous."
+      },
+      {
+        "title": "Aide en graphisme et PAO",
+        "text": "Notre équipe peut concevoir et composer vos documents pour qu'ils arrivent prêts à imprimer."
+      },
+      {
+        "title": "Facile à démarrer, facile à joindre",
+        "text": "Envoyez un fichier ou une photo sur WhatsApp, appelez ou passez nous voir. Nous faisons simple et vous donnons un devis clair."
+      }
+    ]
+  },
+  "process": {
+    "title": "De l'idée à l'impression finale en quatre étapes simples",
+    "intro": "Pas de jargon, pas de mauvaise surprise. Voici à quoi vous attendre quand vous travaillez avec nous.",
+    "steps": {
+      "send": {
+        "title": "Envoyez votre fichier ou votre idée",
+        "description": "Écrivez-nous sur WhatsApp, appelez, envoyez un e-mail ou passez simplement à la boutique. Un PDF, une photo de votre modèle ou une idée approximative suffit."
+      },
+      "quote": {
+        "title": "Recevez un devis clair",
+        "description": "Indiquez-nous la quantité, le format et le papier. Nous confirmons le prix et le délai avant de commencer."
+      },
+      "proof": {
+        "title": "Validez, nous imprimons",
+        "description": "Pour les travaux de graphisme et de PAO, vous validez d'abord une épreuve. Ensuite, nous imprimons, relions et finissons votre commande."
+      },
+      "collect": {
+        "title": "Retrait ou réception",
+        "description": "Retirez votre commande à notre boutique de Kannur Road à Kozhikode, ou renseignez-vous sur la livraison."
+      }
+    }
+  },
+  "cta": {
+    "title": "Quelque chose à imprimer ? Envoyez-le-nous.",
+    "text": "Partagez votre fichier ou votre idée sur WhatsApp et nous vous répondrons avec un devis."
+  },
+  "faq": {
+    "title": "Questions fréquentes",
+    "intro": "Quelques réponses rapides avant de nous contacter.",
+    "items": [
+      {
+        "q": "Comment obtenir un prix pour mon travail d'impression ?",
+        "a": "Écrivez-nous sur WhatsApp avec votre fichier (ou une photo de ce dont vous avez besoin), la quantité, le format et le papier. Nous vous répondrons avec un devis clair. Vous pouvez aussi nous appeler ou passer à la boutique."
+      },
+      {
+        "q": "Comment envoyer mon fichier ?",
+        "a": "Le plus rapide est WhatsApp au {{phone}}. Vous pouvez aussi écrire à {{email}}, ou l'apporter sur une clé USB à notre boutique."
+      },
+      {
+        "q": "Proposez-vous du graphisme et de la composition (PAO) ?",
+        "a": "Oui. Nous proposons du graphisme et de la publication assistée par ordinateur (PAO) pour livres, magazines, avis et formulaires, en anglais et en malayalam."
+      },
+      {
+        "q": "Gérez-vous les gros volumes et l'offset, en plus des petits travaux ?",
+        "a": "Oui. Nous faisons de l'impression numérique pour les petits tirages et de l'offset pour les grandes quantités. Indiquez-nous la quantité et nous vous proposerons la meilleure option pour votre budget."
+      },
+      {
+        "q": "De quoi avez-vous besoin pour réaliser une carte d'identification ?",
+        "a": "Envoyez le design ou les informations (nom, photo, numéro d'identification, logo) et le nombre de cartes. Nous imprimons des cartes d'identification PVC durables pour les entreprises, les écoles, les événements et les membres."
+      },
+      {
+        "q": "Où êtes-vous situés et quand êtes-vous ouverts ?",
+        "a": "Notre adresse : {{address}}. Horaires : {{hours}}."
+      }
+    ]
+  },
+  "contact": {
+    "title": "Passez nous voir, appelez-nous ou écrivez-nous",
+    "intro": "Le moyen le plus rapide d'obtenir un devis est WhatsApp. Vous préférez parler ? Appelez, ou passez à la boutique.",
+    "phoneLabel": "Téléphone et WhatsApp",
+    "hoursLabel": "Horaires d'ouverture",
+    "hoursValue": "Lun–Sam, 9h30 – 19h30",
+    "open": "Ouvert maintenant",
+    "closed": "Fermé actuellement",
+    "visitLabel": "Venir à la boutique",
+    "directions": "Itinéraire",
+    "emailLabel": "E-mail",
+    "formTitle": "Demander un devis",
+    "formIntro": "Dites-nous ce qu'il vous faut. Nous vous répondrons sur WhatsApp ou par e-mail.",
+    "mapTitle": "Sthiratha sur Google Maps"
+  },
+  "form": {
+    "name": "Votre nom",
+    "phone": "Numéro de téléphone",
+    "service": "De quoi avez-vous besoin ?",
+    "servicePlaceholder": "Choisir un service (facultatif)",
+    "email": "E-mail",
+    "emailHint": "(uniquement pour les demandes par e-mail)",
+    "message": "Parlez-nous de votre projet",
+    "messagePlaceholder": "Quantité, format, papier, délai…",
+    "errName": "Veuillez saisir votre nom.",
+    "errPhone": "Veuillez saisir votre numéro de téléphone.",
+    "errPhoneInvalid": "Veuillez saisir un numéro de téléphone valide à 10 chiffres.",
+    "errEmail": "Veuillez saisir une adresse e-mail valide.",
+    "errEmailNeeded": "Une adresse e-mail est nécessaire pour envoyer par e-mail.",
+    "errMessage": "Dites-nous brièvement ce dont vous avez besoin.",
+    "sendWhatsapp": "Envoyer sur WhatsApp",
+    "sendEmail": "Envoyer par e-mail",
+    "sending": "Envoi en cours…",
+    "sent": "Merci ! Votre demande a bien été envoyée. Nous vous répondrons bientôt.",
+    "error": "Désolé, l'envoi a échoué. Veuillez nous écrire sur WhatsApp ou nous appeler au",
+    "honeypot": "Laissez ce champ vide"
+  },
+  "footer": {
+    "about": "Impression numérique et offset, reliure, cartes d'identification, tampons et graphisme à Kozhikode depuis 1980.",
+    "services": "Services",
+    "explore": "Explorer",
+    "visit": "Nous rendre visite",
+    "rights": "{{year}} © Sthiratha. Tous droits réservés.",
+    "credit": "Conçu avec ♥ par {{name}}",
+    "terms": "Conditions générales",
+    "privacy": "Politique de confidentialité",
+    "contactUs": "Nous contacter",
+    "address": "S.K. Arcade, Kannur Road, West Nadakkave, Vandipetta, West Hill, Kozhikode, Kerala 673011"
+  },
+  "about": {
+    "heroA": "L'impression à Kozhikode,",
+    "heroB": "depuis 1980",
+    "crumbHome": "Accueil",
+    "crumbStory": "Notre histoire",
+    "imageAlt": "Archives de la presse Sthiratha, aux premiers temps",
+    "title": "De la salle de rédaction à l'atelier d'impression",
+    "p1": "a débuté en 1980 comme quotidien du soir, puis s'est étendue aux magazines hebdomadaires. Nous sommes ensuite entrés dans le secteur commercial, en commençant par l'impression typographique traditionnelle, puis en évoluant vers l'impression numérique et offset pour offrir des solutions d'impression de haute qualité.",
+    "p2": "À l'ère d'internet, nous nous lançons désormais dans le marketing numérique et la conception de sites web, afin d'apporter un soutien solide à votre marque et à votre entreprise.",
+    "qualityTitle": "Notre qualité.",
+    "qualityText": "Notre objectif est de vous offrir les meilleurs produits et services, pour votre plus grande satisfaction.",
+    "journeyTitle": "Comment nous avons grandi avec Kozhikode",
+    "milestones": [
+      {
+        "year": "1980",
+        "title": "Un quotidien du soir",
+        "text": "Sthiratha débute comme quotidien du soir, puis s'étend aux magazines hebdomadaires."
+      },
+      {
+        "year": "Ensuite",
+        "title": "Impression typographique commerciale",
+        "text": "Nous entrons dans le secteur commercial, en commençant par l'impression typographique traditionnelle."
+      },
+      {
+        "year": "Puis",
+        "title": "Impression numérique et offset",
+        "text": "Nous adoptons les technologies numérique et offset pour des solutions d'impression de haute qualité."
+      },
+      {
+        "year": "Aujourd'hui",
+        "title": "Marketing numérique et conception web",
+        "text": "À l'ère d'internet, nous accompagnons aussi votre marque et votre entreprise avec le marketing numérique et la conception de sites web."
+      }
+    ]
+  }
+}

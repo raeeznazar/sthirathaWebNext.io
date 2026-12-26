@@ -1,4 +1,4 @@
-import type { SVGProps } from "react";
+import type { SVGProps, ReactElement } from "react";
 
 export type IconName =
   | "whatsapp"
@@ -20,7 +20,19 @@ export type IconName =
   | "user"
   | "document"
   | "message"
-  | "arrow-right";
+  | "arrow-right"
+  | "arrow-up-right"
+  | "chevron-down"
+  | "check"
+  | "printer"
+  | "layers"
+  | "design"
+  | "id-card"
+  | "stamp"
+  | "book"
+  | "scan"
+  | "box"
+  | "globe";
 
 const paths: Record<IconName, React.ReactNode> = {
   whatsapp: (
@@ -50,9 +62,7 @@ const paths: Record<IconName, React.ReactNode> = {
   phone: (
     <path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1C10.6 21 3 13.4 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.6.1.4 0 .8-.2 1z" />
   ),
-  clock: (
-    <path d="M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20zm1 10.5-4.3 2.5-.7-1.2 3.5-2V6h1.5z" />
-  ),
+  clock: <path d="M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20zm1 10.5-4.3 2.5-.7-1.2 3.5-2V6h1.5z" />,
   "map-pin": (
     <path d="M12 2a7 7 0 0 0-7 7c0 5.3 7 13 7 13s7-7.7 7-13a7 7 0 0 0-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z" />
   ),
@@ -66,26 +76,59 @@ const paths: Record<IconName, React.ReactNode> = {
   user: (
     <path d="M12 12a5 5 0 1 0 0-10 5 5 0 0 0 0 10zm0 2c-4.4 0-8 2.2-8 5v3h16v-3c0-2.8-3.6-5-8-5z" />
   ),
-  document: (
-    <path d="M6 2h9l5 5v15H6zm8 1.5V8h4.5zM8 12h8v1.5H8zm0 3.5h8V17H8zm0-7h4v1.5H8z" />
-  ),
-  message: (
-    <path d="M4 4h16a1 1 0 0 1 1 1v12a1 1 0 0 1-1 1H8l-4 4V5a1 1 0 0 1 1-1z" />
-  ),
+  document: <path d="M6 2h9l5 5v15H6zm8 1.5V8h4.5zM8 12h8v1.5H8zm0 3.5h8V17H8zm0-7h4v1.5H8z" />,
+  message: <path d="M4 4h16a1 1 0 0 1 1 1v12a1 1 0 0 1-1 1H8l-4 4V5a1 1 0 0 1 1-1z" />,
   "arrow-right": <path d="M13.2 5.6 12 6.9l4 4.1H4v1.8h12l-4 4.1 1.2 1.3L20 12z" />,
+  "arrow-up-right": <path d="M7 7h10v10h-2v-6.6l-8.3 8.3-1.4-1.4L13.6 9H7z" />,
+  "chevron-down": <path d="M12 15.5 5.5 9l1.1-1.1 5.4 5.4 5.4-5.4L18.5 9z" />,
+  check: <path d="M9 16.2 4.8 12l-1.4 1.4L9 19 21 7l-1.4-1.4z" />,
+  printer: (
+    <path d="M19 8H5a3 3 0 0 0-3 3v6h4v4h12v-4h4v-6a3 3 0 0 0-3-3zm-3 11H8v-5h8zm3-7a1 1 0 1 1 0-2 1 1 0 0 1 0 2zM18 3H6v4h12z" />
+  ),
+  layers: (
+    <path d="m12 18.5-7.4-5.7L3 14.1l9 7 9-7-1.6-1.3zM12 16l7.4-5.7L21 9l-9-7-9 7 1.6 1.3z" />
+  ),
+  design: (
+    <path d="M3 17.25V21h3.75L17.8 9.94l-3.75-3.75zM20.7 7.04a1 1 0 0 0 0-1.41l-2.34-2.34a1 1 0 0 0-1.41 0l-1.83 1.83 3.75 3.75z" />
+  ),
+  "id-card": (
+    <path d="M20 7h-5V4a2 2 0 0 0-2-2h-2a2 2 0 0 0-2 2v3H4a2 2 0 0 0-2 2v11a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V9a2 2 0 0 0-2-2zM11 4h2v5h-2zm-1 8.5a1.5 1.5 0 1 1 0 3 1.5 1.5 0 0 1 0-3zM13 19H7v-.75c0-1.35 1.9-1.75 3-1.75s3 .4 3 1.75zm4-2.5h-3V15h3zm0-3h-3V12h3z" />
+  ),
+  stamp: (
+    <path d="M12 2a3 3 0 0 0-3 3c0 1.3.8 2.4 2 2.8V11H6a3 3 0 0 0-3 3v2h18v-2a3 3 0 0 0-3-3h-5V7.8A3 3 0 0 0 12 2zM3 18h18v2H3z" />
+  ),
+  book: (
+    <path d="M21 5a11 11 0 0 0-3.5-.5c-1.95 0-4.05.4-5.5 1.5-1.45-1.1-3.55-1.5-5.5-1.5S2.45 4.9 1 6v14.65c0 .25.25.5.5.5.1 0 .15-.05.25-.05C3.1 20.45 5.05 20 6.5 20c1.95 0 4.05.4 5.5 1.5 1.35-.85 3.8-1.5 5.5-1.5 1.65 0 3.35.3 4.75 1.05.1.05.15.05.25.05.25 0 .5-.25.5-.5V6c-.6-.45-1.25-.75-2-1zm0 13.5a11 11 0 0 0-3.5-.5c-1.7 0-4.15.65-5.5 1.5V8c1.35-.85 3.8-1.5 5.5-1.5 1.2 0 2.4.15 3.5.5z" />
+  ),
+  scan: (
+    <path d="M4 4h4v2H6v2H4zm12 0h4v4h-2V6h-2zM4 16h2v2h2v2H4zm14 2v-2h2v4h-4v-2zM3 11h18v2H3z" />
+  ),
+  globe: (
+    <path d="M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20zm6.93 6h-2.95a15.65 15.65 0 0 0-1.38-3.56A8.03 8.03 0 0 1 18.93 8zM12 4.04c.83 1.2 1.48 2.53 1.91 3.96h-3.82c.43-1.43 1.08-2.76 1.91-3.96zM4.26 14a8.2 8.2 0 0 1 0-4h3.38a16.5 16.5 0 0 0 0 4zm.81 2h2.95a15.65 15.65 0 0 0 1.38 3.56A7.99 7.99 0 0 1 5.07 16zM8.02 8H5.07a7.99 7.99 0 0 1 4.33-3.56A15.65 15.65 0 0 0 8.02 8zM12 19.96A14.7 14.7 0 0 1 10.09 16h3.82A14.7 14.7 0 0 1 12 19.96zM14.34 14H9.66a14.7 14.7 0 0 1 0-4h4.68a14.7 14.7 0 0 1 0 4zm.26 5.56A15.65 15.65 0 0 0 15.98 16h2.95a8.03 8.03 0 0 1-4.33 3.56zM16.36 14a16.5 16.5 0 0 0 0-4h3.38a8.2 8.2 0 0 1 0 4z" />
+  ),
+  box: (
+    <path d="M20 6h-3V4a2 2 0 0 0-2-2H9a2 2 0 0 0-2 2v2H4a2 2 0 0 0-2 2v11a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V8a2 2 0 0 0-2-2zM9 4h6v2H9z" />
+  ),
 };
+
+const DIRECTIONAL = new Set<IconName>([
+  "arrow-right",
+  "arrow-up-right",
+  "chevron-left",
+  "chevron-right",
+]);
 
 export function Icon({
   name,
   className,
   ...rest
-}: { name: IconName } & SVGProps<SVGSVGElement>) {
+}: { name: IconName } & SVGProps<SVGSVGElement>): ReactElement {
   return (
     <svg
       viewBox="0 0 24 24"
       fill="currentColor"
       aria-hidden="true"
-      className={className}
+      className={`${DIRECTIONAL.has(name) ? "rtl:-scale-x-100 " : ""}${className ?? ""}`}
       {...rest}
     >
       {paths[name]}

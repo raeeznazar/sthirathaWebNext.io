@@ -1,36 +1,32 @@
 "use client";
 
+import type { ReactElement } from "react";
 import { useEffect, useState } from "react";
-import { AnimatePresence, motion } from "framer-motion";
+import { useTranslation } from "react-i18next";
 import { Icon } from "@/components/ui/Icon";
 
-export function BackToTop() {
+export function BackToTop(): ReactElement {
+  const { t } = useTranslation();
   const [visible, setVisible] = useState(false);
 
   useEffect(() => {
-    const onScroll = () => setVisible(window.scrollY > 400);
+    const onScroll = () => setVisible(window.scrollY > 600);
     onScroll();
     window.addEventListener("scroll", onScroll, { passive: true });
     return () => window.removeEventListener("scroll", onScroll);
   }, []);
 
   return (
-    <AnimatePresence>
-      {visible && (
-        <motion.button
-          type="button"
-          aria-label="Back to top"
-          onClick={() => window.scrollTo({ top: 0, behavior: "smooth" })}
-          initial={{ opacity: 0, scale: 0.8, y: 10 }}
-          animate={{ opacity: 1, scale: 1, y: 0 }}
-          exit={{ opacity: 0, scale: 0.8, y: 10 }}
-          transition={{ duration: 0.2, ease: [0.16, 1, 0.3, 1] }}
-          whileHover={{ y: -3 }}
-          className="fixed bottom-6 right-6 z-40 flex h-11 w-11 items-center justify-center rounded-full bg-primary-500 text-white shadow-card transition-colors hover:bg-primary-700 hover:shadow-glow"
-        >
-          <Icon name="chevron-up" className="h-5 w-5" />
-        </motion.button>
-      )}
-    </AnimatePresence>
+    <button
+      type="button"
+      aria-label={t("actions.backToTop")}
+      tabIndex={visible ? 0 : -1}
+      onClick={() => window.scrollTo({ top: 0, behavior: "smooth" })}
+      className={`fixed bottom-[5.25rem] end-4 z-40 hidden h-11 w-11 items-center justify-center rounded-sm border border-gray-200 bg-white text-dark shadow-card transition-all duration-300 ease-premium hover:bg-gray-100 lg:bottom-24 lg:end-6 lg:flex ${
+        visible ? "translate-y-0 opacity-100" : "pointer-events-none translate-y-3 opacity-0"
+      }`}
+    >
+      <Icon name="chevron-up" className="h-5 w-5" />
+    </button>
   );
 }
