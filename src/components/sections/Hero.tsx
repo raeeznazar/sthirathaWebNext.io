@@ -3,6 +3,7 @@
 import type { ReactElement } from "react";
 import { useTranslation } from "react-i18next";
 import { tArray } from "@/i18n/tArray";
+import { FestiveBanner } from "@/components/festive/FestiveBanner";
 import { Icon } from "@/components/ui/Icon";
 import { CONTACT, QUOTE_MESSAGE, whatsappLink } from "@/lib/constants";
 import { assetPath } from "@/lib/asset-path";
@@ -98,6 +99,7 @@ export function Hero(): ReactElement {
             </div>
           </div>
         </div>
+        <FestiveBanner />
       </section>
 
       <section aria-label="Sthiratha" className="border-b border-gray-200 bg-white">

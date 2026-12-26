@@ -3,6 +3,7 @@
 import type { ReactElement } from "react";
 import { useTranslation } from "react-i18next";
 import { tArray } from "@/i18n/tArray";
+import { FestiveCap } from "@/components/festive/FestiveCap";
 import { Container } from "@/components/ui/Container";
 import { SectionHeading } from "@/components/ui/SectionHeading";
 import { Icon, type IconName } from "@/components/ui/Icon";
@@ -42,8 +43,9 @@ export function WhyUs(): ReactElement {
                 as="li"
                 key={item.title}
                 delay={index * 0.07}
-                className="rounded-2xl bg-white/[0.07] p-7 ring-1 ring-white/15 backdrop-blur-sm transition-colors hover:bg-white/[0.11]"
+                className="relative rounded-2xl bg-white/[0.07] p-7 ring-1 ring-white/15 backdrop-blur-sm transition-colors hover:bg-white/[0.11]"
               >
+                <FestiveCap />
                 <span className="flex h-12 w-12 items-center justify-center rounded-xl bg-white/10 text-cmyk-y ring-1 ring-white/20">
                   <Icon name={ICONS[index % ICONS.length]} className="h-6 w-6" />
                 </span>

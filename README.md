@@ -16,6 +16,7 @@ The site's goal is to turn visitors into WhatsApp, phone and email enquiries. It
 - **Six languages** with i18next: English, Hindi, Malayalam, Arabic (right-to-left), French and Spanish
 - Mobile sticky Call / WhatsApp bar, mobile menu, "open now" status, scroll progress and back-to-top (desktop)
 - SEO: per-page metadata, Open Graph and Twitter cards, canonical URLs, JSON-LD (`PrintShop`, `Service`, `BreadcrumbList`, `FAQPage`), `sitemap.xml`, `robots.txt`
+- **Seasonal decorations** that switch on by themselves (see below)
 - No fabricated content: no prices, ratings, reviews or delivery promises (see `PRODUCT.md`)
 
 ---
@@ -80,6 +81,7 @@ src/
 ├── components/
 │   ├── layout/               # Header, Footer, ActionBar, LanguageSwitcher, BackToTop, ...
 │   ├── sections/             # Hero, Services, WhyUs, Process, Faq, Contact, ContactForm, ...
+│   ├── festive/              # Seasonal banner, corner ornaments and artwork
 │   ├── motion/Reveal.tsx     # CSS scroll-reveal wrapper
 │   └── ui/                   # Container, Icon, SectionHeading, Breadcrumbs, OpenNow, CmykStripe
 ├── data/                     # English source content: services, service pages, FAQ, process
@@ -89,7 +91,7 @@ src/
 │   ├── I18nProvider.tsx      # Applies saved or browser language after hydration
 │   ├── tArray.ts             # Typed helper for list translations
 │   └── locales/              # en, hi, ml, ar, fr, es (identical key structure)
-└── lib/                      # constants (contact info, nav), seo, jsonLd, logger, asset-path
+└── lib/                      # constants (contact info, nav), festivals, seo, jsonLd, logger, asset-path
 ```
 
 Root documents:
@@ -125,6 +127,30 @@ Every locale file must have exactly the same keys as `en.json`. `npm test` check
 English is bundled and rendered into the static HTML. Other languages load on demand in the browser, based on the visitor's saved choice or browser language. Google indexes the **English** content only, because translations are applied client-side without separate URLs. Ranking in Hindi or Malayalam would need separate `/hi/`, `/ml/` pages with real translated HTML and `hreflang`.
 
 The WhatsApp and email text prepared for the shop is always English, because the shop staff read it, with a "Preferred language" line when the visitor is not using English.
+
+---
+
+## Seasonal decorations
+
+On festival dates the site adds a greeting banner at the bottom of the hero and a small ornament on the corner of each card: fireworks (New Year), a Santa hat (Christmas, with Santa in the banner), a crescent and star (Ramadan, Eid), a pookalam (Onam), or konna flowers (Vishu). Outside those dates nothing is rendered, and the static HTML never contains them.
+
+**Where the dates come from.** `scripts/fetch-festival-dates.mjs` downloads Google's public "Holidays in India" calendar before every build (`npm run build` runs it first) and saves `src/data/festival-dates.json`. The saved file covers years ahead (currently through 2031), so the site keeps working between builds. A visitor's browser cannot call Google's calendar directly (it needs a key and is blocked by CORS), which is why the fetch happens at build time. If Google cannot be reached, the build uses the saved file. To refresh it by hand: `npm run festival-dates`. Rebuilding the site once a year (or when you want the newest dates) is enough.
+
+The visitor's browser then picks the festival from today's date in India time (`src/lib/festivals.ts`), with no network request.
+
+| Festival | Shows (around Google's date) |
+|---|---|
+| New Year | 31 December to 2 January |
+| Christmas | 25 to 30 December |
+| Ramadan | From Ramadan start until the day before Eid |
+| Eid al-Fitr | One day before to two days after Google's Ramzan Id date |
+| Onam | Nine days before Thiruvonam to the day after |
+| Vishu | One day either side of Google's Vishu date |
+
+- Google marks some Ramadan and Eid dates "tentative", and Kerala's moon sighting can differ by a day, so those windows are generous.
+- If the saved file has nothing for the current period, fixed rules (Christmas, New Year, Vishu) and the browser's Islamic calendar (Ramadan, Eid) take over. Onam has no fallback.
+- Preview any festival at any time with `?festival=newYear`, `christmas`, `eid`, `ramadan`, `onam` or `vishu` on the URL.
+- Greetings are translated in `festive.*` in each locale file. Window lengths are the `WINDOW` constant in `festivals.ts`.
 
 ---
 
