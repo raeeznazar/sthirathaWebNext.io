@@ -284,5 +284,13 @@
         "text": "À l'ère d'internet, nous accompagnons aussi votre marque et votre entreprise avec le marketing numérique et la conception de sites web."
       }
     ]
+  },
+  "festive": {
+    "christmas": "Joyeux Noël",
+    "ramadan": "Ramadan Mubarak",
+    "eid": "Aïd Moubarak",
+    "onam": "Joyeux Onam",
+    "vishu": "Joyeux Vishu",
+    "newYear": "Bonne année"
   }
 }

@@ -3,6 +3,7 @@
 import type { ReactElement } from "react";
 import { useTranslation } from "react-i18next";
 import { Icon, type IconName } from "@/components/ui/Icon";
+import { FestiveCap } from "@/components/festive/FestiveCap";
 import { Container } from "@/components/ui/Container";
 import { SectionHeading } from "@/components/ui/SectionHeading";
 import { ContactForm } from "@/components/sections/ContactForm";
@@ -26,7 +27,8 @@ function Row({
   children: React.ReactNode;
 }) {
   return (
-    <li className="flex items-start gap-4 rounded-2xl bg-white p-5 shadow-soft ring-1 ring-dark/5">
+    <li className="relative flex items-start gap-4 rounded-2xl bg-white p-5 shadow-soft ring-1 ring-dark/5">
+      <FestiveCap />
       <span className="flex h-11 w-11 flex-shrink-0 items-center justify-center rounded-xl bg-primary-50 text-primary-600">
         <Icon name={icon} className="h-5 w-5" />
       </span>
@@ -102,7 +104,8 @@ export function Contact(): ReactElement {
           </Reveal>
 
           <Reveal direction="right" delay={0.1} className="lg:col-span-7">
-            <div className="rounded-2xl bg-white p-6 shadow-card ring-1 ring-dark/5 sm:p-8">
+            <div className="relative rounded-2xl bg-white p-6 shadow-card ring-1 ring-dark/5 sm:p-8">
+              <FestiveCap />
               <h3 className="font-display text-2xl font-semibold text-dark">
                 {t("contact.formTitle")}
               </h3>

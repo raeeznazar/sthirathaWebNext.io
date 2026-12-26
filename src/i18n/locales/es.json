@@ -284,5 +284,13 @@
         "text": "Para la era de internet, ahora también apoyamos tu marca y tu negocio con marketing digital y diseño web."
       }
     ]
+  },
+  "festive": {
+    "christmas": "Feliz Navidad",
+    "ramadan": "Ramadán Mubarak",
+    "eid": "Eid Mubarak",
+    "onam": "Feliz Onam",
+    "vishu": "Feliz Vishu",
+    "newYear": "Feliz Año Nuevo"
   }
 }

@@ -5,6 +5,7 @@ import Image from "next/image";
 import Link from "next/link";
 import { useTranslation } from "react-i18next";
 import { SERVICES, SERVICE_GROUPS, type Service } from "@/data/services";
+import { FestiveCap } from "@/components/festive/FestiveCap";
 import { Container } from "@/components/ui/Container";
 import { Icon } from "@/components/ui/Icon";
 import { SectionHeading } from "@/components/ui/SectionHeading";
@@ -38,11 +39,12 @@ function ServiceCard({ service, index }: { service: Service; index: number }) {
     <Reveal
       as="article"
       delay={(index % 4) * 0.06}
-      className="group relative flex h-full flex-col overflow-hidden rounded-2xl bg-white shadow-card ring-1 ring-dark/5 transition-all duration-300 hover:-translate-y-1 hover:shadow-card-hover"
+      className="group relative flex h-full flex-col rounded-2xl bg-white shadow-card ring-1 ring-dark/5 transition-all duration-300 hover:-translate-y-1 hover:shadow-card-hover"
     >
       <div id={`service-${service.id}`} className="scroll-mt-24" />
+      <FestiveCap />
       <div
-        className={`relative aspect-[16/10] overflow-hidden sm:aspect-[4/3] ${
+        className={`relative aspect-[16/10] overflow-hidden rounded-t-2xl sm:aspect-[4/3] ${
           service.image
             ? cutout
               ? "bg-gradient-to-br from-primary-50 via-white to-primary-100"

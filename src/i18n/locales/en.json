@@ -284,5 +284,13 @@
         "text": "For the internet era, we now also support your brand and business with digital marketing and web design."
       }
     ]
+  },
+  "festive": {
+    "christmas": "Merry Christmas",
+    "ramadan": "Ramadan Kareem",
+    "eid": "Eid Mubarak",
+    "onam": "Happy Onam",
+    "vishu": "Happy Vishu",
+    "newYear": "Happy New Year"
   }
 }

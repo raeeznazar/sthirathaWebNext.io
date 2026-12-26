@@ -4,9 +4,11 @@
   "private": true,
   "scripts": {
     "dev": "next dev",
+    "prebuild": "node scripts/fetch-festival-dates.mjs",
     "build": "next build",
     "start": "next start",
     "lint": "next lint",
+    "festival-dates": "node scripts/fetch-festival-dates.mjs",
     "test": "vitest run",
     "format": "prettier --write \"src/**/*.{ts,tsx,css}\"",
     "format:check": "prettier --check \"src/**/*.{ts,tsx,css}\""
